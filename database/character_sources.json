@@ -1,0 +1,82 @@
+[
+  {
+    "page": "https://www.nailoong.com/ipStar/Nailong/",
+    "url": "https://www.nailoong.com/_ipx/q_85/img/ipStar/image_nailoong.png",
+    "sha256": "acc6c84e4bfd5d507feca0228050e18a5734323a3cfd3a8b1d7f6c531ceca6c5",
+    "img": "database/images/characters/nailong_01.png",
+    "text": "nailong",
+    "split": "gallery"
+  },
+  {
+    "page": "https://k.sina.com.cn/article_3058542253_b64da6ad04001d5s2.html",
+    "url": "https://k.sinaimg.cn/n/sinakd20240807ac/480/w240h240/20240807/8b58-068c577d6fc29ddb28f705ba81eb7a44.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
+    "sha256": "dfb516ffa669688a8d180c2a5d7062dbff7d0d402a96e901ef9b7bd849a70fa1",
+    "img": "database/images/characters/nailong_02.jpg",
+    "text": "nailong",
+    "split": "gallery"
+  },
+  {
+    "page": "https://k.sina.com.cn/article_3058542253_b64da6ad04001d5s2.html",
+    "url": "https://k.sinaimg.cn/n/sinakd20240807ac/775/w397h378/20240807/77f4-c35b3db917df74bca18784f28f95229a.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
+    "sha256": "7b4df26f3a743945982deaca88f789f0713844d370a8de082541c9c9e32792a1",
+    "img": "database/images/characters/nailong_03.jpg",
+    "text": "nailong",
+    "split": "gallery"
+  },
+  {
+    "page": "https://naiwahub.com/zh",
+    "url": "https://naiwahub.com/media/naiwa/dot-naiwa-0005-clean-a9421854bb8cdc0f-poster.webp",
+    "sha256": "a9421854bb8cdc0f0b2cc3f606510ef0b4ee8844e69eea7813c6074edc085325",
+    "img": "database/images/characters/naiwa_01.webp",
+    "text": "naiwa",
+    "split": "gallery"
+  },
+  {
+    "page": "https://naiwahub.com/zh",
+    "url": "https://naiwahub.com/media/naiwa/dot-naiwa-0039-poster.webp",
+    "sha256": "501d8d3e9f5bafc27a2088a37de48c8ea2bd703dea528ccf65217f81c08d0d77",
+    "img": "database/images/characters/naiwa_02.webp",
+    "text": "naiwa",
+    "split": "gallery"
+  },
+  {
+    "page": "https://naiwahub.com/zh",
+    "url": "https://naiwahub.com/media/naiwa/dot-naiwa-0950-clean-c326655be05ef02c-poster.webp",
+    "sha256": "c326655be05ef02c77c98e86802c898071d4e8ed5da8f51af7bedb47dc0c94b7",
+    "img": "database/images/characters/naiwa_03.webp",
+    "text": "naiwa",
+    "split": "gallery"
+  },
+  {
+    "page": "https://k.sina.com.cn/article_3058542253_b64da6ad04001d5s2.html",
+    "url": "https://k.sinaimg.cn/n/sinakd20240807ac/480/w240h240/20240807/7905-0ee1e9d6c7815658d7042a31c329ceb6.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
+    "sha256": "cc0f106c616ed4579ce95343513ef36bb36989ff7c51b065ef217c47117fd50a",
+    "img": "database/holdout/nailong_01.jpg",
+    "text": "nailong",
+    "split": "holdout"
+  },
+  {
+    "page": "https://k.sina.com.cn/article_3058542253_b64da6ad04001d5s2.html",
+    "url": "https://k.sinaimg.cn/n/sinakd20240807ac/462/w240h222/20240807/fc5d-805d41fb642bd549a345bd474223f95c.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
+    "sha256": "03ad90718440f7ddf5f60d1924d85b0d0505eab32c61de0ccbfcbeb917e544c4",
+    "img": "database/holdout/nailong_02.jpg",
+    "text": "nailong",
+    "split": "holdout"
+  },
+  {
+    "page": "https://naiwahub.com/zh",
+    "url": "https://naiwahub.com/media/naiwa/dot-naiwa-0464-poster.webp",
+    "sha256": "482bf9acfe5e0aa50de059334b867ff0d3525935b781c14101d4e08ae651199b",
+    "img": "database/holdout/naiwa_01.webp",
+    "text": "naiwa",
+    "split": "holdout"
+  },
+  {
+    "page": "https://naiwahub.com/zh",
+    "url": "https://naiwahub.com/media/naiwa/douyin-7615586360291839247-01-poster.webp",
+    "sha256": "cf24282302565d1a978b14152e7f5f2c03a49243bc82b600d641f2592f9f961e",
+    "img": "database/holdout/naiwa_02.webp",
+    "text": "naiwa",
+    "split": "holdout"
+  }
+]

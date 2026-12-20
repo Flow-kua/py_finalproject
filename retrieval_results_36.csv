@@ -1,0 +1,41 @@
+﻿direction,query,target_id,target_rank,target_score,top1_id,top1_score,top3_ids
+text_to_image,a landscape with yellow crops and two tall trees,11,1,0.688659,11,0.688659,11 20 5
+image_to_text,database/images/met_436535.jpg,11,1,0.717516,11,0.717516,11 10 19
+text_to_image,Japanese print of a breaking ocean wave,12,1,0.767278,12,0.767278,12 20 9
+image_to_text,database/images/met_45434.jpg,12,1,0.732167,12,0.732167,12 11 1
+text_to_image,a bouquet of blue flowers in a vase,13,1,0.726744,13,0.726744,13 20 16
+image_to_text,database/images/met_436528.jpg,13,1,0.762821,13,0.762821,13 10 9
+text_to_image,Venetian canal with boats,14,1,0.659666,14,0.659666,14 10 29
+image_to_text,database/images/met_437853.jpg,14,1,0.674789,14,0.674789,14 9 10
+text_to_image,ballerinas practicing indoors,15,1,0.660271,15,0.660271,15 9 1
+image_to_text,database/images/met_438817.jpg,15,1,0.712226,15,0.712226,15 10 9
+text_to_image,still life with fruit on a table,16,1,0.711197,16,0.711197,16 13 9
+image_to_text,database/images/met_435882.jpg,16,1,0.71188,16,0.71188,16 10 13
+text_to_image,a seated man holding a musical instrument,17,1,0.729852,17,0.729852,17 29 9
+image_to_text,database/images/met_436944.jpg,17,1,0.710356,17,0.710356,17 10 7
+text_to_image,horses running together at a fair,18,1,0.638609,18,0.638609,18 5 29
+image_to_text,database/images/met_435702.jpg,18,1,0.675902,18,0.675902,18 9 10
+text_to_image,a town on a hill before a storm,19,1,0.711681,19,0.711681,19 11 12
+image_to_text,database/images/met_436575.jpg,19,1,0.725004,19,0.725004,19 10 9
+text_to_image,yellow sunflower heads on blue,20,1,0.610991,20,0.610991,20 13 5
+image_to_text,database/images/met_436524.jpg,20,4,0.650975,11,0.686079,11 10 9
+text_to_image,a lion statue with a human head,21,2,0.69174,22,0.695236,22 21 27
+image_to_text,database/images/met_544442.jpg,21,1,0.744578,21,0.744578,21 22 24
+text_to_image,a carved monkey sitting upright,22,1,0.689832,22,0.689832,22 34 21
+image_to_text,database/images/met_545213.jpg,22,1,0.759945,22,0.759945,22 21 23
+text_to_image,a bright blue hippo,23,1,0.693749,23,0.693749,23 31 34
+image_to_text,database/images/met_544227.jpg,23,1,0.764547,23,0.764547,23 22 21
+text_to_image,ancient Roman sculpture of a man’s head and shoulders,24,1,0.755158,24,0.755158,24 27 21
+image_to_text,database/images/met_248851.jpg,24,1,0.747824,24,0.747824,24 22 21
+text_to_image,a red clay dish,25,1,0.744305,25,0.744305,25 2 9
+image_to_text,database/images/met_246733.jpg,25,1,0.751996,25,0.751996,25 22 21
+text_to_image,knight in golden armor,26,1,0.676047,26,0.676047,26 27 35
+image_to_text,database/images/met_23939.jpg,26,1,0.754689,26,0.754689,26 27 22
+text_to_image,engraved metal headgear,27,1,0.630764,27,0.630764,27 29 24
+image_to_text,database/images/met_22634.jpg,27,1,0.740936,27,0.740936,27 29 9
+text_to_image,an upright medieval sword,28,1,0.710667,28,0.710667,28 29 26
+image_to_text,database/images/met_24832.jpg,28,1,0.677251,28,0.677251,28 29 9
+text_to_image,detail of an antique firearm,29,1,0.690436,29,0.690436,29 28 27
+image_to_text,database/images/met_24869.jpg,29,1,0.738353,29,0.738353,29 9 27
+text_to_image,an Egyptian temple displayed indoors,30,1,0.738452,30,0.738452,30 21 22
+image_to_text,database/images/met_547802.jpg,30,1,0.733292,30,0.733292,30 21 9

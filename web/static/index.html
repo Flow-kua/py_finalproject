@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>图寻 · 本地图文检索</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="icon" href="data:,">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <svg width="35" height="35" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="34" height="34" rx="10" fill="#2857db"/>
+          <circle cx="12" cy="12" r="3" fill="#fff"/>
+          <path d="M5 25l7-7 4 4 7-10 8 13a4 4 0 0 1-4 3H9q-3 0-4-3" fill="#fff"/>
+          <path d="M14 28l6-8 6 8" fill="#92b6ff"/>
+        </svg>
+        图寻 <span>本地图文检索</span>
+      </div>
+      <button id="library" disabled>
+        <svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>
+        图文库 <b id="count"></b>
+      </button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="search" aria-label="选择检索方式">
+      <nav>
+        <button id="byText" aria-pressed="true">
+          <svg viewBox="0 0 24 24"><path d="M4 7V4h16v3M12 4v16m-4 0h8"/></svg>以文搜图
+        </button>
+        <button id="byImage" aria-pressed="false">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1.4"/><path d="m3 18 5-5 4 4 5-7 4 5"/></svg>以图搜文
+        </button>
+      </nav>
+      <form id="textForm">
+        <div class="field">
+          <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+          <input id="query" type="search" aria-label="图片描述" maxlength="500" placeholder="输入图片描述，建议使用英文" value="a panda" required>
+          <button class="primary">搜索</button>
+        </div>
+        <div class="examples">试一试
+          <button type="button">a panda</button>
+          <button type="button">birds in flight</button>
+          <button type="button">a vintage car</button>
+          <button type="button">ice cream</button>
+        </div>
+      </form>
+      <div id="imageForm" hidden>
+        <input hidden id="upload" type="file" accept="image/jpeg,image/png,image/webp">
+        <button id="drop">
+          <img id="preview" alt="查询图" hidden>
+          <span id="filename">选择或拖入图片</span>
+          <span class="primary">上传图片</span>
+        </button>
+        <div class="examples">JPG、PNG 或 WebP · 最大 10 MB <button id="choose">从图文库选择</button></div>
+      </div>
+    </section>
+    <p role="status" id="status"></p>
+    <section id="results" hidden>
+      <div class="heading">
+        <h1 id="title"></h1>
+        <button id="expand"></button>
+      </div>
+      <div id="cards"></div>
+      <section class="plot">
+        <div class="heading">
+          <h2>匹配得分</h2>
+          <span>按图库编号排列 · 余弦相似度</span>
+        </div>
+        <div class="scroll"><img id="chart" alt="每条记录的匹配得分"></div>
+      </section>
+    </section>
+  </main>
+  <dialog id="dialog" aria-labelledby="galleryTitle">
+    <div class="heading">
+      <h2 id="galleryTitle">图文库</h2>
+      <button id="close" aria-label="关闭">×</button>
+    </div>
+    <p>选择一张照片，查找最匹配的说明文字。</p>
+    <div id="photos"></div>
+  </dialog>
+  <template id="card">
+    <article>
+      <img>
+      <div class="meta"><strong></strong><span></span><b></b></div>
+      <p lang="en"></p>
+    </article>
+  </template>
+</body>
+</html>

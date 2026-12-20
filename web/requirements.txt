@@ -1,0 +1,6 @@
+-r ../requirements.txt
+fastapi>=0.110
+uvicorn>=0.23
+matplotlib>=3.7
+python-multipart>=0.0.20
+threadpoolctl>=3.1

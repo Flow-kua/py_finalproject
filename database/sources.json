@@ -1,0 +1,222 @@
+[
+  {
+    "img": "database/images/met_436535.jpg",
+    "object_id": 436535,
+    "title": "Wheat Field with Cypresses",
+    "artist": "Vincent van Gogh",
+    "date": "1889",
+    "source": "https://www.metmuseum.org/art/collection/search/436535",
+    "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-42549-001.jpg",
+    "license": "CC0",
+    "sha256": "af0e3486621c210b54932d055294051b5601aa3362af4b84ab97e2831f8163bc"
+  },
+  {
+    "img": "database/images/met_45434.jpg",
+    "object_id": 45434,
+    "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
+    "artist": "Katsushika Hokusai",
+    "date": "ca. 1830–32",
+    "source": "https://www.metmuseum.org/art/collection/search/45434",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/web-large/DP130155.jpg",
+    "license": "CC0",
+    "sha256": "b76ccf0710b8e4b32e778a45e5398a0cf4777994523116f994a0430f4ee6a841"
+  },
+  {
+    "img": "database/images/met_436528.jpg",
+    "object_id": 436528,
+    "title": "Irises",
+    "artist": "Vincent van Gogh",
+    "date": "1890",
+    "source": "https://www.metmuseum.org/art/collection/search/436528",
+    "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP346474.jpg",
+    "license": "CC0",
+    "sha256": "2df23777df020586fddefd46891b24ae5eda2094b6b2e5d03a12c236eed4f248"
+  },
+  {
+    "img": "database/images/met_437853.jpg",
+    "object_id": 437853,
+    "title": "Venice, from the Porch of Madonna della Salute",
+    "artist": "Joseph Mallord William Turner",
+    "date": "ca. 1835",
+    "source": "https://www.metmuseum.org/art/collection/search/437853",
+    "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP169568.jpg",
+    "license": "CC0",
+    "sha256": "6f1c4b129cc7302098a4bfc3c835e5b932c3b0fa8566544bdb54a694ab4c7656"
+  },
+  {
+    "img": "database/images/met_438817.jpg",
+    "object_id": 438817,
+    "title": "The Dance Class",
+    "artist": "Edgar Degas",
+    "date": "1874",
+    "source": "https://www.metmuseum.org/art/collection/search/438817",
+    "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20101-001.jpg",
+    "license": "CC0",
+    "sha256": "e06ff1c9490053cf3f9c8351d0f939febf9ef92b8059a809ba541d16ebfccde0"
+  },
+  {
+    "img": "database/images/met_435882.jpg",
+    "object_id": 435882,
+    "title": "Still Life with Apples and a Pot of Primroses",
+    "artist": "Paul Cézanne",
+    "date": "ca. 1890",
+    "source": "https://www.metmuseum.org/art/collection/search/435882",
+    "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT47.jpg",
+    "license": "CC0",
+    "sha256": "0b9fba184d463349df09b8c6e7ecfcff89bc1c1db31e526551250fcadf884f0e"
+  },
+  {
+    "img": "database/images/met_436944.jpg",
+    "object_id": 436944,
+    "title": "The Spanish Singer",
+    "artist": "Edouard Manet",
+    "date": "1860",
+    "source": "https://www.metmuseum.org/art/collection/search/436944",
+    "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/dp130799.jpg",
+    "license": "CC0",
+    "sha256": "97c04b723161ab32eda216406f3a90698623f6736e3e4f5ba61134a167026513"
+  },
+  {
+    "img": "database/images/met_435702.jpg",
+    "object_id": 435702,
+    "title": "The Horse Fair",
+    "artist": "Rosa Bonheur",
+    "date": "1852–55",
+    "source": "https://www.metmuseum.org/art/collection/search/435702",
+    "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23550-001.jpg",
+    "license": "CC0",
+    "sha256": "525c8b861d616b8c55bff075d6808a47a4a4d29de5ddadfb903be5b3b24dd16f"
+  },
+  {
+    "img": "database/images/met_436575.jpg",
+    "object_id": 436575,
+    "title": "View of Toledo",
+    "artist": "El Greco (Domenikos Theotokopoulos)",
+    "date": "ca. 1599–1600",
+    "source": "https://www.metmuseum.org/art/collection/search/436575",
+    "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP349564.jpg",
+    "license": "CC0",
+    "sha256": "5f30ee908910e71a789447fa8b0c3eda0070602d9ddd1daa1145554d617deaef"
+  },
+  {
+    "img": "database/images/met_436524.jpg",
+    "object_id": 436524,
+    "title": "Sunflowers",
+    "artist": "Vincent van Gogh",
+    "date": "1887",
+    "source": "https://www.metmuseum.org/art/collection/search/436524",
+    "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-41223-001.jpg",
+    "license": "CC0",
+    "sha256": "e84f82f453c52151d3a28ef22a22faeefdd5dda51f656c4b089c4b88dab8b508"
+  },
+  {
+    "img": "database/images/met_544442.jpg",
+    "object_id": 544442,
+    "title": "Sphinx of Hatshepsut",
+    "artist": "",
+    "date": "ca. 1473–1458 BCE",
+    "source": "https://www.metmuseum.org/art/collection/search/544442",
+    "image_url": "https://images.metmuseum.org/CRDImages/eg/web-large/DP-24216-003.jpg",
+    "license": "CC0",
+    "sha256": "a558f285c3ad27327c48a7b28875553a61bfc7c4938ce8bb12316fdfc0913140"
+  },
+  {
+    "img": "database/images/met_545213.jpg",
+    "object_id": 545213,
+    "title": "Figure of a Baboon",
+    "artist": "",
+    "date": "664–525 BCE",
+    "source": "https://www.metmuseum.org/art/collection/search/545213",
+    "image_url": "https://images.metmuseum.org/CRDImages/eg/web-large/DP-28668-005.jpg",
+    "license": "CC0",
+    "sha256": "5bae7343336d071915748ea4b258cd9b2faaa288595aa2a01abdc35ebe0de88b"
+  },
+  {
+    "img": "database/images/met_544227.jpg",
+    "object_id": 544227,
+    "title": "Hippopotamus (\"William\")",
+    "artist": "",
+    "date": "ca. 1961–1878 B.C.",
+    "source": "https://www.metmuseum.org/art/collection/search/544227",
+    "image_url": "https://images.metmuseum.org/CRDImages/eg/web-large/DP248993.jpg",
+    "license": "CC0",
+    "sha256": "964dd9aa3bc9e498894a97f8c6bc53cfa299587917fe699c894f2f08a0c174d5"
+  },
+  {
+    "img": "database/images/met_248851.jpg",
+    "object_id": 248851,
+    "title": "Marble portrait bust of the emperor Gaius, known as Caligula",
+    "artist": "",
+    "date": "37–41 CE",
+    "source": "https://www.metmuseum.org/art/collection/search/248851",
+    "image_url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP337262.jpg",
+    "license": "CC0",
+    "sha256": "99565fae0879fb9ee797deec622c19cb62bbe2acc3c070ee332a9f8717b6967e"
+  },
+  {
+    "img": "database/images/met_246733.jpg",
+    "object_id": 246733,
+    "title": "Terracotta bowl with barbotine decoration",
+    "artist": "",
+    "date": "mid-1st to mid-2nd century CE",
+    "source": "https://www.metmuseum.org/art/collection/search/246733",
+    "image_url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP1420.jpg",
+    "license": "CC0",
+    "sha256": "4b7bd801e851f2054a55c0dbb23775162a3aabda16b22f64a70d8ec70929777d"
+  },
+  {
+    "img": "database/images/met_23939.jpg",
+    "object_id": 23939,
+    "title": "Armor Garniture of George Clifford (1558–1605), Third Earl of Cumberland",
+    "artist": "Jacob Halder",
+    "date": "1586",
+    "source": "https://www.metmuseum.org/art/collection/search/23939",
+    "image_url": "https://images.metmuseum.org/CRDImages/aa/web-large/DT259974.jpg",
+    "license": "CC0",
+    "sha256": "9ff7883b1a7cf6ff815f0d4488fe1d8f2444811d8f2ddb6cc0e8f3da5e3dd984"
+  },
+  {
+    "img": "database/images/met_22634.jpg",
+    "object_id": 22634,
+    "title": "Burgonet",
+    "artist": "Filippo Negroli",
+    "date": "dated 1543",
+    "source": "https://www.metmuseum.org/art/collection/search/22634",
+    "image_url": "https://images.metmuseum.org/CRDImages/aa/web-large/DP-12880-022.jpg",
+    "license": "CC0",
+    "sha256": "4084cb843c8823f797f53742b98c803cb52dce3efe39236579ca84976d981ba0"
+  },
+  {
+    "img": "database/images/met_24832.jpg",
+    "object_id": 24832,
+    "title": "Viking Sword",
+    "artist": "",
+    "date": "10th century",
+    "source": "https://www.metmuseum.org/art/collection/search/24832",
+    "image_url": "https://images.metmuseum.org/CRDImages/aa/web-large/DT758.jpg",
+    "license": "CC0",
+    "sha256": "bbba2bfacf279619696db5fe53fc2e18812aefabb3d5135058c6770703b3c843"
+  },
+  {
+    "img": "database/images/met_24869.jpg",
+    "object_id": 24869,
+    "title": "Flintlock Gun",
+    "artist": "De Lacollombe",
+    "date": "ca. 1730–40",
+    "source": "https://www.metmuseum.org/art/collection/search/24869",
+    "image_url": "https://images.metmuseum.org/CRDImages/aa/web-large/sfrl1974.4_202480.jpg",
+    "license": "CC0",
+    "sha256": "f663dfea082979c72635d8422864ffe2b21e4dca561ed31f16c390a2eb4cd2bb"
+  },
+  {
+    "img": "database/images/met_547802.jpg",
+    "object_id": 547802,
+    "title": "The Temple of Dendur",
+    "artist": "",
+    "date": "completed by 10 CE",
+    "source": "https://www.metmuseum.org/art/collection/search/547802",
+    "image_url": "https://images.metmuseum.org/CRDImages/eg/web-large/DP240337.jpg",
+    "license": "CC0",
+    "sha256": "e42524d24d7203523bf414ee9950782b9f8775d1ee848c5f1fee38910b8b5a0f"
+  }
+]
