@@ -1,18 +1,14 @@
 # 图寻 · 图文双向检索
 
-输入英文描述查找图片，或上传图片查找说明。网页按余弦相似度展示匹配结果，并按图库编号绘制每条记录的得分。模型使用课程提供的 OpenCLIP ViT-B/32 权重，两个编码器均用 NumPy 实现，可在 CPU 上运行。
+一个在本地运行的图文搜索网页。输入英文描述可以找图片，上传图片可以找图库里最接近的文字说明。
 
-| 查询 | 第一名 | 相似度 |
-| --- | --- | ---: |
-| `a panda` | 图 08，成都大熊猫 | 0.713 |
-| `a bright blue hippo` | [图 23，蓝色河马](database/images/met_544227.jpg) | 0.694 |
-| 上传图 23 | A turquoise hippopotamus figurine has dark plant patterns on its back. | 0.765 |
+比如搜 `a bright blue hippo`，排在第一的是[这只蓝色河马](database/images/met_544227.jpg)，得分 0.694。把同一张图传回去，排在第一的说明是 “A turquoise hippopotamus figurine has dark plant patterns on its back.”，得分 0.765。
+
+两个方向的分数不同，因为第一次比较的是搜索短语和图片，第二次比较的是图片和图库里更完整的描述。
 
 ## 运行
 
-使用 Python 3.11，在项目根目录执行。已有完整课程文件和图库的本地项目可直接运行 `python main.py`。
-
-从 GitHub 克隆后，先将课程 Project 4 学生包中的 **`openclip.npz` 和完整的 `demo_data/`** 放到 `main.py` 同级。权重文件大小为 613,030,292 字节，包含图像、文本两套参数和分词规则。仓库已提供 20 张开放馆藏图片。其余角色图通过来源清单恢复，首次下载需要联网和 curl。
+本地使用 Python 3.11，CPU 即可运行。仓库不包含 `openclip.npz` 和 `demo_data/`，需要将这两项放在 `main.py` 同级。权重文件应包含 OpenCLIP ViT-B/32 的图像参数、文本参数和分词规则。
 
 ```bash
 python -m pip install -r web/requirements.txt
@@ -20,15 +16,48 @@ python prepare_characters.py
 python main.py
 ```
 
-访问 [http://127.0.0.1:8000](http://127.0.0.1:8000)。首次启动会按 [gallery.json](database/gallery.json) 计算图像和文本特征，保存在 `database/gallery.npz`。两组矩阵均为 36 × 512，第 i 行对应同一条图文记录。更换图片或说明后重启服务即可更新。推理和评测均可离线运行。
+网页地址为 [127.0.0.1:8000](http://127.0.0.1:8000)。首次下载角色图片需要联网并使用 curl。文件齐全后，直接运行 `python main.py` 即可。
 
-## 实现
+## 代码结构
 
-- [图像编码器](image_encoder.py) 将 224 × 224 的图片分成 49 块，用 CLS 向量汇总图像信息。[文本编码器](text_encoder.py) 使用因果注意力，取第一个 EOT 位置表示整句话。
-- [CLIP](clip.py) 把两种输入编码为 512 维单位向量。[检索模块](retrieval.py) 将查询向量与另一种模态的候选向量逐一做点积，再按得分降序排列。
-- [图库](database.py) 保存路径、文本和特征。[绘图模块](visualization.py) 保留原始编号，便于对照排名和柱状图。页面和接口见 [web](web/README.md)。
+```text
+py_finalproject/
+├── main.py                 # 加载模型和图库，启动服务
+├── database.py             # 读取图文记录，计算和缓存特征
+├── retrieval.py            # 以文搜图、以图搜文、排序
+├── visualization.py        # 绘制匹配得分柱状图
+├── clip.py                 # 编码接口、余弦相似度和对比损失
+├── image_encoder.py        # 图像编码器和共用的 Transformer 层
+├── text_encoder.py         # 文本编码器
+├── preprocess_image.py     # 缩放、裁剪和归一化
+├── preprocess_text.py      # 分词和编号
+├── database/
+│   ├── gallery.json        # 图片路径和对应文字
+│   ├── gallery.npz         # 首次运行时生成的特征矩阵
+│   ├── images/             # 馆藏图和角色图
+│   ├── queries.json        # 文搜图测试短语
+│   └── holdout/            # 不参与建库的测试图片
+├── web/
+│   ├── web_app.py          # FastAPI 路由和文件上传
+│   ├── static/             # HTML、CSS 和 JavaScript
+│   └── requirements.txt    # 运行依赖
+├── prepare_characters.py   # 下载并校验角色图片
+├── test.py                 # 编码结果和检索样例检查
+├── evaluate.py             # 双向检索评测
+└── evaluate_characters.py  # 拼音和库外图片测试
+```
 
-## 实验与复现
+## 一次搜索是怎么完成的
+
+想看检索逻辑，可以直接从 [retrieval.py](retrieval.py) 的 `text_to_image()` 开始读。
+
+1. 启动时，[database.py](database.py) 按图库顺序保存图片和文字的特征。当前有 36 条记录，两组矩阵的形状都是 `(36, 512)`。
+2. 搜索时，[clip.py](clip.py) 将输入的短语编码为一个 512 维单位向量。它和 36 个图片向量分别做点积，就得到 36 个余弦相似度。以图搜文时，换成查询图片与图库中的文字向量比较。
+3. [网页接口](web/README.md) 返回排名和[得分图](visualization.py)。结果卡片按得分从高到低排列，柱状图保留图库编号，方便对照同一张图在不同查询下的得分。
+
+修改图片或说明后重启服务，程序会更新缓存。网页上传的图片只用于当次查询。
+
+## 测试结果
 
 ```bash
 python test.py --check
@@ -36,25 +65,15 @@ python evaluate.py
 python evaluate_characters.py
 ```
 
-**课程检查**　图像、文本向量通过教师 FP32 参考检查，10 个演示案例全部通过。
+图像和文本编码结果与 FP32 参考值一致，10 个检索样例全部通过。
 
-**馆藏检索**　在 36 条候选中测试 20 对馆藏图文。文搜图使用[另写的英文短语](database/queries.json)，图搜文使用配对原图。Top-1 和 Top-3 分别统计目标排第一和进入前三的比例。
+在 36 条记录中测试了 20 对馆藏图文。搜图时用[另写的英文短语](database/queries.json)，搜文字时用对应的原图。Top-1 表示正确结果排在第一，Top-3 表示正确结果进入前三。
 
 | 方向 | Top-1 | Top-3 |
 | --- | ---: | ---: |
 | 文搜图 | 19/20（95%） | 20/20（100%） |
 | 图搜文 | 19/20（95%） | 19/20（95%） |
 
-[40 次检索明细](retrieval_results_36.csv) 中，狮身人面像在文搜图时排第 2，向日葵对应的说明在图搜文时排第 4。可用 `python evaluate.py --csv run2.csv` 另存结果，文件名需未被占用。
+[40 次检索记录](retrieval_results_36.csv)里有两次没排到第一。搜 `a lion statue with a human head` 时，狒狒雕像排在了狮身人面像前面。上传向日葵的画作时，对应的文字排在第 4。
 
-**库外图片测试**　每个角色有 3 张入库图，分别使用 `nailong` 和 `naiwa` 两个标签。按拼音搜图时，首张正确图片分别排第 7 和第 2。另取每个角色 2 张未入库图片，在去重后的 32 条文本中检索，Top-1 为 0/4。这组结果只反映这 4 张图片与拼音标签的匹配情况。
-
-## 数据来源
-
-| 编号 | 数据 | 来源 |
-| --- | --- | --- |
-| 01–10 | 课程演示图文 | Project 4 学生包的 `demo_data/` |
-| 11–30 | 绘画、雕塑、器物及建筑 | [大都会艺术博物馆开放馆藏](https://www.metmuseum.org/hubs/open-access) · [作品清单](database/sources.json) |
-| 31–36 及 4 张库外图 | 奶龙和奶娃（奶蛙） | [原始页面、下载地址和校验值](database/character_sources.json) |
-
-馆藏图片的 CC0 标记仅适用于对应作品。角色图片与课程数据未打包到公开仓库。若外部图片链接失效，可按清单中的路径放入已有原图，再运行下载脚本核对文件。
+另外用 `nailong` 和 `naiwa` 试了纯拼音检索。每个角色有 3 张入库图，第一张匹配图片分别排在第 7 和第 2。再用 4 张没入库的图片搜索，去重后的 32 条候选文字中，没有一次把正确拼音排在第一。这个小实验只覆盖了两个角色和 4 张查询图。
